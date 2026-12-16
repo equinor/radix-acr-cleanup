@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM docker.io/golang:1.27.3-alpine3.24 AS builder
+FROM --platform=$BUILDPLATFORM docker.io/golang:1.27.5-alpine3.25 AS builder
 
 ARG TARGETARCH
 
@@ -17,7 +17,7 @@ COPY . .
 RUN go build -ldflags="-s -w" -o /build/radix-acr-cleanup ./cmd/acr-cleanup/.
 
 # Final stage
-FROM alpine:3.24
+FROM alpine:3.25
 
 WORKDIR /app/
 
