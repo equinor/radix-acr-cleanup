@@ -2,7 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
-## [1.5.0](https://github.com/equinor/radix-acr-cleanup/compare/v1.4.5..v1.5.0) - 2026-10-30
+## [1.5.1](https://github.com/equinor/radix-acr-cleanup/compare/v1.5.0..v1.5.1) - 2026-12-17
+
+### 🐛 Bug Fixes
+
+- *(chore)* Bump dependencies (#161) - ([3cfc0ee](https://github.com/equinor/radix-acr-cleanup/commit/3cfc0ee20ad57f9b43cf483b925dbb13600e5bcb)) by @nilsgstrabo in [#161](https://github.com/equinor/radix-acr-cleanup/pull/161)
+
+
+## [1.5.0](https://github.com/equinor/radix-acr-cleanup/compare/v1.4.5..v1.5.0) - 2026-11-06
 
 ### 🚀 Features
 
